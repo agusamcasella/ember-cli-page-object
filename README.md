@@ -31,7 +31,7 @@ Compatibility
 * Ember CLI v2.13 or above
 * Node.js v12 or above
 
-Let's work together to improve this addon!
+Let's work together to improve this addon!!
 
 You can find us on the [official Ember Discord server](https://discord.gg/zT3asNS), or [open an issue on Github](https://github.com/san650/ember-cli-page-object/issues) to request features, report bugs or just to ask any question.
 
